@@ -7,7 +7,8 @@ This document applies strictly to Mod Creators publishing their modifications (m
    - Submitting a mod for release listing does not transfer ownership of the mod to y0zn.
 
 2. Required Submission Package:
-   To publish a mod publicly through this project's Releases, submit your package via the official Telegram bot (@rdr1mobile_Community_mods_bot) including:
+   To publish a mod publicly through this project's Releases, submit your package via the official Telegram bot (https://t.me/rdr1mobile_Community_mods_bot
+) including:
    - Mod files compressed in ZIP format
    - Cryptographic file hash (e.g., SHA-256) of the ZIP archive
    - Detailed mod description
