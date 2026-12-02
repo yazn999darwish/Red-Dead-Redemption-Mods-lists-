@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mods listVersion="1" updated="2026-12-02">
+  <mod id="green-grass" versionCode="1" category="graphics">
+    <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="green_grass_v1.0.0" />
+    <author>yazn999darwish</author>
+    <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/green_grass_v1.0.0/green-grass.zip</url>
+    <size>4272314</size>
+    <sha256>9ba341dc30a3abc95d35a102dd7fffe5971f595b0b78eb3e5eb2e64dffd042b6</sha256>
+    <minGameVersion>1.58</minGameVersion>
+    <replacements>
+      <rpf name="mapres_android.rpf">
+        <replace path="root/0x5A49D38B/0x5479235C"
+                 file="swall.wtd"
+                 origSha256="c1d0c1ce7fa7b7c13ff5192d15b81665629abf91cb374b56f8f35848eec2a18c"
+                 newSha256="60b21721ee8a99d384b012f7c38fa13e839e567c8c0c5a216f2acbe79193a4f2" />
+      </rpf>
+    </replacements>
+  </mod>
+</mods>
