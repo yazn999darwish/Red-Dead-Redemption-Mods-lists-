@@ -18,12 +18,12 @@
     </replacements>
   </mod>
   <mod id="Gun smoke" versionCode""1.0.0" category="graphics">
-    <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag=""/>
+    <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="gun_smoke_v1.0.0"/>
     <author>y0zn</author>
     <channel name="" url=""/>
-    <url></> 
+    <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/gun_smoke_v1.0.0/base_shotgun.zip</> 
       <size></size>
-      <hash256></hash256>
+      <hash256>sha256:16023e7fc9b7d930d4f36d41a3cee1d16542ba50154e8961bf6a573c636ce30d</hash256>
       <minGameVersion>1.58</minGameVersion>
     <replacements>
       <rpf name="tune_android.rpf">
