@@ -2,7 +2,7 @@
 <mods listVersion="1" updated="2026-12-02">
   <mod id="green-grass" versionCode="1" category="graphics">
     <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="green_grass_v1.0.0" />
-    <author>yazn999darwish</author>
+    <author>y0zn</author>
     <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/green_grass_v1.0.0/green-grass.zip</url>
     <size>4272314</size>
     <sha256>9ba341dc30a3abc95d35a102dd7fffe5971f595b0b78eb3e5eb2e64dffd042b6</sha256>
