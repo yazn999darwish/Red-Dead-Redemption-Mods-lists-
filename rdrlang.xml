@@ -1,1 +1,25 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- rdrlang.xml — قائمة حزم اللغات. نفس بنية rdrmods.xml ونفس المحرك (v26: نفس المحلّل والجلب والتثبيت، بسجل مستقل).
+     تُرفع إلى main في مستودع Red-Dead-Redemption-Mods-lists- ويجلبها التطبيق من الرابط الخام.
+     بُنيت 2026-12-03 من إصدار Arabicl_rdr1mobile_v1.0.0، بلا تحقق من الرابط بطلب يزن. -->
+<mods listVersion="1" updated="2026-12-03">
+  <mod id="arabic-rdr1mobile" versionCode="1" category="language">
+    <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="Arabicl_rdr1mobile_v1.0.0" />
+    <name>ترجمة ريد ديد ردمشن</name>
+    <author>مجد للتعريب</author>
+    <description>استمتع بترجمة كاملة لقصة للعبة مع كامل ال DLC و المهام الجانبية مع ترجمة للواجهة والاعدادات على الاندرويد</description>
+    <thumbnail>https://github.com/user-attachments/assets/9ec83fc5-894d-46c6-9181-6cc6e6737c44</thumbnail>
+    <channel name="مجد للتعريب" url="https://t.me/MajdArabization1" />
+    <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/Arabicl_rdr1mobile_v1.0.0/arabic_rdr1mobile.zip</url>
+    <size>237336417</size>
+    <sha256>fb7740ca46027e6ce81123aa23a82007cf6cf3f6804d51de35ea785f0e94703b</sha256>
+    <minGameVersion>1.58</minGameVersion>
+    <replacements>
+     
+      <rpf name="flash_android.rpf" file="arabic_rdr1mobile/flash_android.rpf" newSha256="611a78553e6344db0bfaf771859c50deda36c0809d814757f0b6091ecdd5028b" />
+      <rpf name="fonts_android.rpf" file="arabic_rdr1mobile/fonts_android.rpf" newSha256="d4683c46bb37c4c7f89248cc2f9d4bcc747d882425dcdef7b49f211f34dba3fc" />
+      <rpf name="strings_android.rpf" file="arabic_rdr1mobile/strings_android.rpf" origSha256="80389acf4037ee3499d32101702374b7a85c5252bde2ff462307904e60655ea2" newSha256="a3477d969149e97f38561eaba398841d6c240fa18c39d04a7bda315c701b9a79" />
+    </replacements>
+  </mod>
+</mods>
