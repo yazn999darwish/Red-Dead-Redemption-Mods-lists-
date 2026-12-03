@@ -1,8 +1,5 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- rdrlang.xml — قائمة حزم اللغات. نفس بنية rdrmods.xml ونفس المحرك (v26: نفس المحلّل والجلب والتثبيت، بسجل مستقل).
-     تُرفع إلى main في مستودع Red-Dead-Redemption-Mods-lists- ويجلبها التطبيق من الرابط الخام.
-     بُنيت 2026-12-03 من إصدار Arabicl_rdr1mobile_v1.0.0، بلا تحقق من الرابط بطلب يزن. -->
 <mods listVersion="1" updated="2026-12-03">
   <mod id="arabic-rdr1mobile" versionCode="1" category="language">
     <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="Arabicl_rdr1mobile_v1.0.0" />
