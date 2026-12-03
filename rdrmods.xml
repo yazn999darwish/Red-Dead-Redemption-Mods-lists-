@@ -30,7 +30,7 @@
         <replace path="root/0xA562A52D/0xA4FEB6F7/0x803E392C/0x2F5F2D05"
                  file="base_shotgun.weap"
                  origSha256="c1d0c1ce7fa7b7c13ff5192d15b81665629abf91cb374b56f8f35848eec2a18c"
-                 newSha256="60b21721ee8a99d384b012f7c38fa13e839e567c8c0c5a216f2acbe79193a4f2" />
+                 newSha256="7d2cb5c554a566de359b78b39f74c416f033c3a155b00e86985718acff1b1da1" />
       </rpf>
     </replacements>
 </mods>
