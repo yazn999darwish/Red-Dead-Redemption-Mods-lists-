@@ -33,4 +33,21 @@
       </rpf>
     </replacements>
   </mod>
+  
+  <mod id="black suit " versionCode="1" category="graphics">
+    <release repo="yazn999darwish/Red-Dead-Redemption-Mods-lists-" tag="green_grass_v1.0.0" />
+    <author>y0zn</author>
+    <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/green_grass_v1.0.0/green-grass.zip</url>
+    <size>4272314</size>
+    <sha256>9ba341dc30a3abc95d35a102dd7fffe5971f595b0b78eb3e5eb2e64dffd042b6</sha256>
+    <minGameVersion>1.58</minGameVersion>
+    <replacements>
+      <rpf name="mapres_android.rpf">
+        <replace path="root/0x5A49D38B/0x4874FD1E"
+                 file="smic_player_oldduster_1.wtd"
+                 origSha256="26c4776d04b718ecaf085f287211d71711e944efe57f9fdfa41882d2ae2d5513"
+                 newSha256="d54bb3939f54b04392b4f574a6944f5d69214bf57f4c8ff0f0f1982e65ba6eed" />
+      </rpf>
+    </replacements>
+  </mod>
 </mods>
