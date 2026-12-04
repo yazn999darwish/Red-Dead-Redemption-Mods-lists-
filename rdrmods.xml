@@ -39,7 +39,7 @@
     <author>y0zn</author>
     <url>https://github.com/yazn999darwish/Red-Dead-Redemption-Mods-lists-/releases/download/black_suit_v1.0.0/smic_player_oldduster_1.zip</url>
     <size>8049204</size>
-    <sha256>sha256:f665d5b22373bbf2505417a3db740055ee12de2d5a2e6be7899302d2a4e676db</sha256>
+    <sha256>f665d5b22373bbf2505417a3db740055ee12de2d5a2e6be7899302d2a4e676db</sha256>
     <minGameVersion>1.58</minGameVersion>
     <replacements>
       <rpf name="mapres_android.rpf">
